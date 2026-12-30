@@ -4,13 +4,23 @@
 
 **[下载最新版安装包](https://github.com/xdd250/LumaIsland/releases/latest/download/LumaIsland-Setup.exe)**　·　[查看更新说明与校验值](https://github.com/xdd250/LumaIsland/releases/latest)
 
-**单击展开　·　中键打开 18 个工具　·　右键设置　·　Ctrl + K 查找**
+**单击展开　·　中键打开 19 个工具　·　右键设置　·　Ctrl + K 查找**
 
-[QQ 与微信消息示例](https://github.com/user-attachments/assets/651b0fe3-82e4-4469-a87c-053fb1853581)　·　[六个新工具图解](https://github.com/user-attachments/assets/5ef52465-ab79-4442-bc40-a410a2cbfad1)　·　[安装说明](#安装)
+[2.10.2 新功能图解](https://github.com/user-attachments/assets/7f8a5f5f-f57d-4f98-8b83-4ddd7eb20c25)　·　[QQ 与微信消息示例](https://github.com/user-attachments/assets/651b0fe3-82e4-4469-a87c-053fb1853581)　·　[六个实用工具图解](https://github.com/user-attachments/assets/5ef52465-ab79-4442-bc40-a410a2cbfad1)　·　[安装说明](#安装)
 
-![灵动岛 2.10.0 全功能总览，包含胶囊状态、主要面板、18 个工具、提醒和设置](https://github.com/user-attachments/assets/4deb3eb9-c755-4cb2-97ce-1d525527d9c4)
+![灵动岛 2.10.2 全功能总览，包含胶囊状态、主要面板、19 个工具、提醒和设置](https://github.com/user-attachments/assets/3575b028-7666-4c94-80a4-3d9cbdd4e8ee)
 
-想在胶囊上看到 QQ 或微信消息，右键打开「QQ 与微信消息」，按需开启。可选仅显示应用、发件人或消息预览，点击新消息就能打开对应应用。提醒依赖 Windows 系统通知，安装后默认关闭。
+## 清理 C 盘
+
+中键点击胶囊，选择 **日常工具 → 清理 C 盘**。先扫描满 7 天的临时文件、日志、崩溃转储和部分着色器缓存。点右箭头可查看明细和逐个勾选。默认不选文件，**确认后永久删除，不经过回收站**。不会清空下载、桌面、文档或回收站。
+
+## QQ 与微信消息
+
+右键打开「QQ 与微信消息」，分别开启 QQ 或微信，可选仅显示应用、发件人或消息预览，点击新消息就能打开对应应用。预览依赖 Windows 系统通知。微信兼容提醒还可识别部分微信弹窗和任务栏闪烁，只提示打开微信，不读取弹窗正文。仅托盘图标闪烁时可能收不到提醒。
+
+## 本机额度记录
+
+右键打开「AI 额度」，开启「优先显示本机额度记录」。联网失败时，点圆环可查看 Codex 最近的有效记录和记录时间。本机数据可能滞后，无法核实账号，额度提醒仍需联网。新安装默认关闭本机读取和聊天提醒。
 
 ## 安装
 

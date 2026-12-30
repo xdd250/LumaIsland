@@ -4,6 +4,14 @@
 
 **[下载最新版安装包](https://github.com/xdd250/LumaIsland/releases/latest/download/LumaIsland-Setup.exe)**　·　[查看更新说明与校验值](https://github.com/xdd250/LumaIsland/releases/latest)
 
+**单击展开　·　中键打开 18 个工具　·　右键设置　·　Ctrl + K 查找**
+
+[QQ 与微信消息示例](https://github.com/user-attachments/assets/651b0fe3-82e4-4469-a87c-053fb1853581)　·　[六个新工具图解](https://github.com/user-attachments/assets/5ef52465-ab79-4442-bc40-a410a2cbfad1)　·　[安装说明](#安装)
+
+![灵动岛 2.10.0 全功能总览，包含胶囊状态、主要面板、18 个工具、提醒和设置](https://github.com/user-attachments/assets/4deb3eb9-c755-4cb2-97ce-1d525527d9c4)
+
+想在胶囊上看到 QQ 或微信消息，右键打开「QQ 与微信消息」，按需开启。可选仅显示应用、发件人或消息预览，点击新消息就能打开对应应用。提醒依赖 Windows 系统通知，安装后默认关闭。
+
 ## 安装
 
 支持 Windows 10 2004 及以上版本和 Windows 11，限 x64。下载安装只需要 **LumaIsland-Setup.exe**，无需登录 GitHub。安装器包含 .NET 桌面运行时，可自选安装目录和桌面快捷方式。
